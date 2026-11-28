@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored | Dr. Yishuang Xu</title>
+  <meta name="description" content="Which jurisdiction leads the tokenisation race? A four-dimension scorecard comparing regulation, live products, infrastructure, and institutional adoption across the UK, Hong Kong, and Singapore. Original analysis by Dr. Yishuang Xu.">
+  <meta name="author" content="Dr. Yishuang Xu">
+  <meta property="og:title" content="UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored">
+  <meta property="og:description" content="A four-dimension scorecard comparing tokenisation across the UK, Hong Kong, and Singapore. Scored and analysed by Dr. Yishuang Xu.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://sherryxu.com/tokenisation-race">
+  <meta property="og:image" content="https://img.youtube.com/vi/W0XsM4Jq_jw/maxresdefault.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored">
+  <meta name="twitter:description" content="A four-dimension scorecard comparing tokenisation across the UK, Hong Kong, and Singapore.">
+  <meta name="twitter:image" content="https://img.youtube.com/vi/W0XsM4Jq_jw/maxresdefault.jpg">
+  <link rel="canonical" href="https://sherryxu.com/tokenisation-race">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored",
+    "author": {
+      "@type": "Person",
+      "name": "Dr. Yishuang Xu",
+      "url": "https://sherryxu.com"
+    },
+    "datePublished": "2026-11-28",
+    "description": "Which jurisdiction leads the tokenisation race? A four-dimension scorecard comparing the UK, Hong Kong, and Singapore across regulation, live products, infrastructure, and institutional adoption.",
+    "mainEntityOfPage": "https://sherryxu.com/tokenisation-race"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored",
+    "description": "A four-dimension scorecard comparing tokenisation regulation, live products, infrastructure, and institutional adoption across the UK, Hong Kong, and Singapore.",
+    "thumbnailUrl": "https://img.youtube.com/vi/W0XsM4Jq_jw/maxresdefault.jpg",
+    "uploadDate": "2026-11-01",
+    "contentUrl": "https://www.youtube.com/watch?v=W0XsM4Jq_jw",
+    "embedUrl": "https://www.youtube.com/embed/W0XsM4Jq_jw",
+    "duration": "PT10M",
+    "author": {
+      "@type": "Person",
+      "name": "Dr. Yishuang Xu",
+      "url": "https://sherryxu.com"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --text-primary: #1a1a2e;
+      --text-secondary: #4a4a68;
+      --text-muted: #7a7a96;
+      --bg-page: #fafaf8;
+      --bg-card: #ffffff;
+      --bg-scorecard: #f4f3f0;
+      --border: #e4e3df;
+      --accent: #2d5a7b;
+      --accent-light: #e8f0f6;
+      --uk-color: #1e3a5f;
+      --hk-color: #c41e3a;
+      --sg-color: #d42e12;
+      --score-high: #1a7a4c;
+      --score-mid: #b8860b;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Newsreader', Georgia, serif;
+      --max-width: 760px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+    .site-header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .site-name {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+    .site-nav a {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      margin-left: 1.5rem;
+    }
+    .site-nav a:hover { color: var(--accent); }
+
+    /* Article layout */
+    .article-container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    /* Article header */
+    .article-meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 1.25rem;
+    }
+    .article-subtitle {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      margin-bottom: 2rem;
+    }
+    .byline {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    .byline-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.875rem;
+      flex-shrink: 0;
+    }
+    .byline-text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+    .byline-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Body text */
+    .article-body p {
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Section headings */
+    .article-body h2 {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      letter-spacing: -0.01em;
+    }
+    .article-body h3 {
+      font-family: var(--font-sans);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Video embed */
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      margin: 2rem 0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Scorecard table */
+    .scorecard-wrapper {
+      margin: 2rem 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+    .scorecard-title {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      padding: 1rem 1.25rem 0.5rem;
+    }
+    .scorecard-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9375rem;
+    }
+    .scorecard-table thead th {
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.75rem 1.25rem;
+      text-align: center;
+      border-bottom: 2px solid var(--border);
+      color: var(--text-secondary);
+    }
+    .scorecard-table thead th:first-child {
+      text-align: left;
+    }
+    .scorecard-table thead th.col-uk { color: var(--uk-color); }
+    .scorecard-table thead th.col-hk { color: var(--hk-color); }
+    .scorecard-table thead th.col-sg { color: var(--sg-color); }
+
+    .scorecard-table tbody td {
+      padding: 0.75rem 1.25rem;
+      text-align: center;
+      border-bottom: 1px solid var(--bg-scorecard);
+      font-variant-numeric: tabular-nums;
+    }
+    .scorecard-table tbody td:first-child {
+      text-align: left;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+    .scorecard-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .scorecard-table .total-row td {
+      font-weight: 700;
+      font-size: 1rem;
+      border-top: 2px solid var(--border);
+      border-bottom: none;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      background: var(--bg-scorecard);
+    }
+    .score-leader {
+      color: var(--score-high);
+      font-weight: 700;
+    }
+
+    /* Country profile cards */
+    .country-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg-card);
+      padding: 1.75rem;
+      margin: 2rem 0;
+    }
+    .country-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+    .country-flag {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+    .country-name {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    .country-nickname {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+    .country-score-badge {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 100px;
+      margin-bottom: 1rem;
+    }
+    .country-score-badge.leader {
+      background: #e6f4ec;
+      color: var(--score-high);
+    }
+    .country-score-badge.contender {
+      background: #fef7e6;
+      color: var(--score-mid);
+    }
+    .country-card p {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+      line-height: 1.65;
+    }
+    .watch-box {
+      background: var(--bg-scorecard);
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin-top: 1rem;
+    }
+    .watch-box strong {
+      color: var(--text-primary);
+    }
+
+    /* Verdict section */
+    .verdict-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    @media (min-width: 580px) {
+      .verdict-grid { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .verdict-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      background: var(--bg-card);
+      text-align: center;
+    }
+    .verdict-item .verdict-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+    .verdict-item .verdict-country {
+      font-size: 1.5rem;
+      margin-bottom: 0.25rem;
+    }
+    .verdict-item .verdict-score {
+      font-family: var(--font-sans);
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .verdict-item p {
+      font-family: var(--font-serif) !important;
+      font-size: 0.875rem !important;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Framework list */
+    .framework-list {
+      list-style: none;
+      counter-reset: fw;
+      margin: 1.5rem 0;
+    }
+    .framework-list li {
+      counter-increment: fw;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+    .framework-list li::before {
+      content: counter(fw, decimal-leading-zero);
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-light);
+      border-radius: 6px;
+      padding: 0.2rem 0.5rem;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .framework-list li strong {
+      font-family: var(--font-sans);
+      font-weight: 600;
+    }
+
+    /* CTA section */
+    .cta-section {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding-top: 2rem;
+    }
+    .cta-section h2 {
+      margin-top: 0;
+    }
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    .cta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .cta-link:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+    .site-footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .article-container { padding: 2rem 1rem 3rem; }
+      .scorecard-table { font-size: 0.8125rem; }
+      .scorecard-table thead th,
+      .scorecard-table tbody td { padding: 0.6rem 0.75rem; }
+      .country-card { padding: 1.25rem; }
+      .site-nav a { margin-left: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="site-name">Dr. Yishuang Xu</a>
+      <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/tokenisation-race">Tokenisation</a>
+        <a href="https://sherryxu.substack.com" target="_blank" rel="noopener">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="article-container">
+    <div class="article-meta">Analysis &middot; November 2026</div>
+    <h1>UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored</h1>
+    <p class="article-subtitle">The race has moved from labs to legislation. A four-dimension scorecard reveals who is ahead, and whose strategy you should follow.</p>
+
+    <div class="byline">
+      <div class="byline-avatar">YX</div>
+      <div class="byline-text">
+        <strong>Dr. Yishuang Xu</strong><br>
+        Plinthos &middot; Digiwise Consulting &middot; University of Manchester
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>The UK has announced the first G7 tokenised sovereign bond. Hong Kong has HK$10.7 billion in tokenised fund assets under management and 24/7 tokenised deposits running live. Singapore is scaling Project Guardian from sandbox to commercial and running cross-border pilots with Japan, the UK, and Switzerland.</p>
+      <p>But which jurisdiction is actually ahead, and which strategy should you back?</p>
+      <p>I scored all three across four dimensions, each rated out of 10. Here is what the numbers show.</p>
+
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/W0XsM4Jq_jw"
+          title="UK vs Hong Kong vs Singapore: The Tokenisation Race, Scored"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <!-- Framework -->
+      <h2>The scoring framework</h2>
+      <p>Four dimensions, each scored 1 to 10, for a total out of 40:</p>
+      <ol class="framework-list">
+        <li><strong>Regulation</strong>: clarity, speed, and scope of the legal framework for tokenised assets</li>
+        <li><strong>Live products</strong>: tokenised assets actually trading or in commercial production today</li>
+        <li><strong>Infrastructure</strong>: settlement systems, 24/7 operations, and cross-chain interoperability</li>
+        <li><strong>Institutional adoption</strong>: which major banks and asset managers are building, not just piloting</li>
+      </ol>
+
+      <!-- Scorecard -->
+      <div class="scorecard-wrapper">
+        <div class="scorecard-title">Head-to-head scorecard</div>
+        <table class="scorecard-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th class="col-uk">&#127468;&#127463; UK</th>
+              <th class="col-hk">&#127469;&#127472; HK</th>
+              <th class="col-sg">&#127480;&#127468; SG</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Regulation</td>
+              <td>8</td>
+              <td class="score-leader">9</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Live products</td>
+              <td>5</td>
+              <td class="score-leader">9</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Infrastructure</td>
+              <td>7</td>
+              <td class="score-leader">9</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Institutional adoption</td>
+              <td>8</td>
+              <td>8</td>
+              <td>8</td>
+            </tr>
+            <tr class="total-row">
+              <td>Total</td>
+              <td>28/40</td>
+              <td class="score-leader">35/40</td>
+              <td>28/40</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- UK -->
+      <div class="country-card">
+        <div class="country-header">
+          <span class="country-flag">&#127468;&#127463;</span>
+          <span class="country-name">United Kingdom</span>
+          <span class="country-nickname">"The Architect"</span>
+        </div>
+        <span class="country-score-badge contender">28 / 40</span>
+        <p>The UK has the most comprehensive regulatory framework and the biggest ambition, but it is still building. The headline is DIGIT, the first G7 tokenised sovereign bond, with Barclays, HSBC, Lloyds, Morgan Stanley, NatWest, and RBC as lead managers, targeting Q1 2027.</p>
+        <p>Behind that sits a joint FCA and Bank of England vision covering wholesale market tokenisation, fund tokenisation rules already live under PS26/7, and an open consultation on tokenised collateral. The Digital Securities Sandbox is in its Gate 1 phase, with xLiquida accepted and interoperability built in from the start through the HSBC Orion to LSEG link.</p>
+        <p>The UK's strength is architecture: it is designing for scale. Its weakness is speed. Live products score just 5 out of 10 because regulatory ambition has outpaced actual market deployment.</p>
+        <div class="watch-box"><strong>What to watch:</strong> DIGIT bond launch, Q1 2027. If it lands on schedule, the UK's score jumps significantly.</div>
+      </div>
+
+      <!-- HK -->
+      <div class="country-card">
+        <div class="country-header">
+          <span class="country-flag">&#127469;&#127472;</span>
+          <span class="country-name">Hong Kong</span>
+          <span class="country-nickname">"The Speedster"</span>
+        </div>
+        <span class="country-score-badge leader">35 / 40</span>
+        <p>Hong Kong is today's winner. It has the most live products, the fastest regulatory path, and the best infrastructure score of the three.</p>
+        <p>EnsembleTX delivers 24/7 tokenised deposit settlement. Standard Chartered's commercial product is operational. HSBC's RedCoin stablecoin has 50,000 users. The SFC secondary trading framework has been live since April 2026, and the jurisdiction now has the largest tokenised fund market in Asia by assets under management at HK$10.7 billion.</p>
+        <p>Project Ensemble is advancing from sandbox to real-value transactions through the GL1 consortium, which includes HSBC, J.P. Morgan, MUFG, SG-FORGE, and Standard Chartered, with cross-border interoperability as a core design goal.</p>
+        <div class="watch-box"><strong>What to watch:</strong> Project Ensemble real-value transactions, live now.</div>
+      </div>
+
+      <!-- SG -->
+      <div class="country-card">
+        <div class="country-header">
+          <span class="country-flag">&#127480;&#127468;</span>
+          <span class="country-name">Singapore</span>
+          <span class="country-nickname">"The Connector"</span>
+        </div>
+        <span class="country-score-badge contender">28 / 40</span>
+        <p>Singapore matches the UK's total score but with a fundamentally different strategy. Where the UK is building comprehensive domestic infrastructure, Singapore is building bridges.</p>
+        <p>Project Guardian is scaling from sandbox to production, with a tokenised MAS Bill trial at S$100 million and the UBS/SBI VCC tokenised fund pilot complete. Cross-border pilots are running with Japan, the UK, and Switzerland. The Schroders/Calastone tokenised investment vehicle points to where fund distribution is heading.</p>
+        <p>Singapore's unique angle is green bond tokenisation. NUS, UOB, and Northern Trust are tokenising green bond ESG reporting, connecting sustainability compliance with on-chain verification. For anyone working in ESG and real estate, this is the pilot to watch: it could define how ESG compliance works on-chain globally.</p>
+        <div class="watch-box"><strong>What to watch:</strong> Green bond tokenisation pilot results, expected H1 2027.</div>
+      </div>
+
+      <!-- Verdict -->
+      <h2>The verdict</h2>
+      <p>The real question is not who is winning. It is which strategy matches yours.</p>
+
+      <div class="verdict-grid">
+        <div class="verdict-item">
+          <div class="verdict-label">Today's winner</div>
+          <div class="verdict-country">&#127469;&#127472;</div>
+          <div class="verdict-score" style="color:var(--score-high)">35/40</div>
+          <p>Need to launch a tokenised product today? Hong Kong has the most live products and the fastest regulatory path.</p>
+        </div>
+        <div class="verdict-item">
+          <div class="verdict-label">Tomorrow's favourite</div>
+          <div class="verdict-country">&#127468;&#127463;</div>
+          <div class="verdict-score" style="color:var(--uk-color)">28/40</div>
+          <p>Building for scale? The UK's regulatory framework is the most comprehensive. DIGIT could reshape sovereign debt.</p>
+        </div>
+        <div class="verdict-item">
+          <div class="verdict-label">The dark horse</div>
+          <div class="verdict-country">&#127480;&#127468;</div>
+          <div class="verdict-score" style="color:var(--sg-color)">28/40</div>
+          <p>Need cross-border reach? Singapore is the bridge, and its green bond work could define ESG compliance on-chain.</p>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-section">
+        <h2>More on tokenisation and digital assets</h2>
+        <p>This scorecard is part of my ongoing research into tokenisation, real-world assets, and digital securities regulation. I cover these topics weekly across my channels.</p>
+        <div class="cta-links">
+          <a href="https://www.youtube.com/@DigiGasStation" target="_blank" rel="noopener" class="cta-link">&#9654; YouTube</a>
+          <a href="https://sherryxu.substack.com" target="_blank" rel="noopener" class="cta-link">&#9993; Newsletter</a>
+          <a href="https://sherryxu.com" class="cta-link">&#128188; Consulting</a>
+        </div>
+        <p style="margin-top:1.5rem; font-size:0.9375rem;">For consulting on tokenisation strategy, regulatory positioning, or digital asset frameworks, get in touch through <a href="https://sherryxu.com" style="color:var(--accent)">Digiwise Consulting</a>.</p>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="site-footer">
+    &copy; 2026 Dr. Yishuang Xu &middot;
+    <a href="https://sherryxu.com">sherryxu.com</a> &middot;
+    <a href="https://plinthos.io">plinthos.io</a>
+  </footer>
+
+</body>
+</html>
