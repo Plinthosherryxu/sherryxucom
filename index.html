@@ -330,46 +330,42 @@
   .thumb-3 { background: #1a6b45; }
   .thumb-4 { background: #6b3a1a; }
 
-  /* ── TOOLS ─────────────────────────────────────────── */
-  #tools { background: var(--surface); }
-  .tools-grid {
+  /* ── LATEST ARTICLES & VIDEOS ─────────────────────── */
+  #latest { background: var(--surface); }
+  .latest-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 1.25rem;
   }
-  .tool-card {
+  .latest-card {
     background: var(--bg);
     border: 1px solid var(--border);
     border-radius: var(--r); padding: 1.5rem;
     transition: box-shadow 0.2s, transform 0.2s;
     display: flex; flex-direction: column;
   }
-  .tool-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.07); transform: translateY(-2px); }
-  .tool-card-top {
-    display: flex; align-items: flex-start;
-    justify-content: space-between; margin-bottom: 0.75rem;
-  }
-  .tool-tag {
+  .latest-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.07); transform: translateY(-2px); }
+  .latest-card-video { grid-column: 1 / -1; }
+  .latest-media { margin-bottom: 1rem; }
+  .latest-tag {
     font-size: 0.7rem; font-weight: 500;
     text-transform: uppercase; letter-spacing: 0.08em;
     padding: 0.25rem 0.6rem; border-radius: 4px;
+    display: inline-block; margin-bottom: 0.75rem; width: fit-content;
   }
-  .tag-workspace { background: var(--teal-lt); color: var(--teal); }
-  .tag-prompts { background: #e8f0fe; color: #1a56a0; }
-  .tag-tool { background: #fce8f3; color: #8b1a5e; }
-  .tag-subscription { background: #ddeeff; color: #1a4a8a; }
-  .tool-price { font-size: 0.9rem; font-weight: 500; color: var(--ink); }
-  .tool-card-title {
+  .tag-video { background: #fce8f3; color: #8b1a5e; }
+  .tag-article { background: var(--teal-lt); color: var(--teal); }
+  .latest-card-title {
     font-family: var(--serif); font-size: 1.1rem;
     font-weight: 400; margin-bottom: 0.6rem;
   }
-  .tool-card-desc { font-size: 0.875rem; color: var(--ink-2); line-height: 1.65; flex-grow: 1; }
-  .tool-card-footer { margin-top: 1.25rem; }
-  .tool-link {
+  .latest-card-desc { font-size: 0.875rem; color: var(--ink-2); line-height: 1.65; flex-grow: 1; }
+  .latest-card-footer { margin-top: 1.25rem; }
+  .latest-link {
     font-size: 0.82rem; font-weight: 500; color: var(--teal);
     display: inline-flex; align-items: center; gap: 0.35rem;
   }
-  .tool-link::after { content: '→'; }
+  .latest-link::after { content: '→'; }
 
   /* ── ARTICLES ─────────────────────────────────────── */
   #articles { background: var(--bg); }
@@ -515,7 +511,7 @@
       <li><a href="#about">About</a></li>
       <li><a href="#book">Featured Book</a></li>
       <li><a href="#books">Books</a></li>
-      <li><a href="#tools">Tools</a></li>
+      <li><a href="#latest">Latest</a></li>
       <li><a href="#consulting">Consulting</a></li>
       <li><a href="/training/">Training</a></li>
       <li><a href="#articles">Articles</a></li>
@@ -543,12 +539,12 @@
       </div>
       <div class="hero-actions fade-up delay-4">
         <a href="#book" class="btn btn-primary">See my book</a>
-        <a href="#tools" class="btn btn-outline">Explore tools</a>
+        <a href="#latest" class="btn btn-outline">Latest articles &amp; videos</a>
         <a href="https://sherryxucom.substack.com/" class="btn-primary" target="_blank" rel="noopener">
-  Get notified — new research, tools &amp; books
+  Get notified — new research &amp; books
 </a>
-<a href="#tools" class="btn-secondary">
-  Explore tools &amp; guides
+<a href="https://www.youtube.com/@DigiGasStation" class="btn-secondary" target="_blank" rel="noopener">
+  Watch on YouTube
 </a>
       </div>
     </div>
@@ -788,67 +784,42 @@
 
 <div class="divider"></div>
 
-<!-- ── TOOLS ─────────────────────────────────────── -->
-<section id="tools">
+<!-- ── LATEST ARTICLES & VIDEOS ──────────────────── -->
+<section id="latest">
   <div class="section-inner">
-    <div class="section-label">Gumroad tools</div>
-    <h2 class="section-title">Tools you can use today</h2>
-    <p class="section-desc">Practical workspaces, frameworks, and prompt libraries for real estate professionals. Open it on Monday, use it on a real problem by Monday afternoon.</p>
-    <div class="tools-grid">
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-tool">Compliance tool</span>
-          <span class="tool-price">$60</span>
-        </div>
-        <div class="tool-card-title">RICS AI Assessment Workbook</div>
-        <div class="tool-card-desc">The offline Excel workbook that satisfies the RICS "Responsible Use of AI" mandatory standard. Fill in the Assessment, get a print-ready material-impact record and auditable sign-off trail — your data never leaves your device.</div>
-        <div class="tool-card-footer"><a href="https://sherryxu.gumroad.com/l/vreobx" target="_blank" class="tool-link">Get on Gumroad</a></div>
+    <div class="section-label">This week</div>
+    <h2 class="section-title">Latest articles &amp; videos</h2>
+    <p class="section-desc">New content every week: practical analysis on AI, ESG, and real estate. Subscribe on <a href="https://sherryxucom.substack.com/" style="color:var(--teal);" target="_blank" rel="noopener">Substack</a> or watch on <a href="https://www.youtube.com/@DigiGasStation" style="color:var(--teal);" target="_blank" rel="noopener">YouTube</a>.</p>
+    <div class="latest-grid">
+
+      <!-- ARTICLE CARD 1 -->
+      <div class="latest-card">
+        <span class="latest-tag tag-article">Article</span>
+        <div class="latest-card-title">One Dollar in Nine</div>
+        <div class="latest-card-desc">Only 1 in 9 tokenised property dollars can actually change hands. Here's why that matters.</div>
+        <div class="latest-card-footer"><a href="https://sherryxucom.substack.com/p/one-dollar-in-nine" target="_blank" rel="noopener" class="latest-link">Read on Substack</a></div>
       </div>
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-workspace">Notion workspace</span>
-          <span class="tool-price">£99</span>
-        </div>
-        <div class="tool-card-title">Token Ready</div>
-        <div class="tool-card-desc">A pre-built Notion workspace for real estate tokenisation due diligence. Structure your analysis, track legal readiness, and evaluate deals — no setup required.</div>
-        <div class="tool-card-footer"><a href="https://sherryxu.gumroad.com/l/token-ready" class="tool-link">Get on Gumroad</a></div>
+
+      <!-- ARTICLE CARD 2 -->
+      <div class="latest-card">
+        <span class="latest-tag tag-article">Article</span>
+        <div class="latest-card-title">The BIS Just Studied Tokenised Real Estate</div>
+        <div class="latest-card-desc">Working Paper 1311 analysed 841 tokenised US properties across three platforms from 2019 to 2025. The findings are nuanced, important, and worth your time.</div>
+        <div class="latest-card-footer"><a href="https://sherryxucom.substack.com/p/the-bis-just-studied-tokenised-real" target="_blank" rel="noopener" class="latest-link">Read on Substack</a></div>
       </div>
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-prompts">UK business guide</span>
-          <span class="tool-price">£19</span>
+
+      <!-- VIDEO CARD — uncomment and replace VIDEO_ID when ready -->
+      <!--
+      <div class="latest-card latest-card-video">
+        <div class="latest-media">
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE" title="Latest video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%; aspect-ratio:16/9; border-radius: var(--r);"></iframe>
         </div>
-        <div class="tool-card-title">AI for Your Small Business</div>
-        <div class="tool-card-desc">A UK owner's guide to Claude for Small Business — VAT, GDPR, Making Tax Digital, and step-by-step workflows that save 5–10 hours a month on admin. Written for UK founders, not a US audience.</div>
-        <div class="tool-card-footer"><a href="https://sherryxu.gumroad.com/l/claude-uk-small-business-guide" class="tool-link">Get on Gumroad</a></div>
+        <span class="latest-tag tag-video">Video</span>
+        <div class="latest-card-title">Video title</div>
+        <div class="latest-card-desc">Video description.</div>
       </div>
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-prompts">Prompt library</span>
-          <span class="tool-price">£29</span>
-        </div>
-        <div class="tool-card-title">AI Edge — Prompt Playbook</div>
-        <div class="tool-card-desc">36 copy-paste AI prompt templates for junior analysts, graduate trainees, and early-career investment and asset management professionals. IC memos, AM reports, market research, and ESG — ready to use today.</div>
-        <div class="tool-card-footer"><a href="https://sherryxu.gumroad.com/l/lkbrnk" class="tool-link">Get on Gumroad</a></div>
-      </div>
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-tool">Decision tool</span>
-          <span class="tool-price">£49</span>
-        </div>
-        <div class="tool-card-title">Deal Tester</div>
-        <div class="tool-card-desc">Enter your deal inputs — purchase price, yield, financing, exit assumptions — and get a structured go/no-go output with commentary. A decision framework, not a spreadsheet to build.</div>
-        <div class="tool-card-footer"><a href="https://sherryxu.gumroad.com/l/token-ready" class="tool-link">Get on Gumroad</a></div>
-      </div>
-      <div class="tool-card">
-        <div class="tool-card-top">
-          <span class="tool-tag tag-subscription">Monthly</span>
-          <span class="tool-price">£9/mo</span>
-        </div>
-        <div class="tool-card-title">PropTech AI Radar</div>
-        <div class="tool-card-desc">Monthly curated intelligence on AI tools, regulatory shifts, and use cases relevant to real estate professionals. I read everything so you don't have to.</div>
-        <div class="tool-card-footer"><a href="https://YOUR-GUMROAD-LINK" class="tool-link">Subscribe on Gumroad</a> <!-- ✏️ EDIT: Replace with your Gumroad subscription URL --></div>
-      </div>
+      -->
+
     </div>
   </div>
 </section>
@@ -1257,7 +1228,7 @@
     <ul class="footer-links">
       <li><a href="#about">About</a></li>
       <li><a href="#book">Featured Book</a></li>
-      <li><a href="#tools">Tools</a></li>
+      <li><a href="#latest">Latest</a></li>
       <li><a href="#articles">Articles</a></li>
       <li><a href="https://substack.com/@sherryxucom" target="_blank">Newsletter</a></li> 
       <li><a href="https://www.linkedin.com/in/yishuang-sherry-xu/" target="_blank">LinkedIn </a></li>
