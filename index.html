@@ -345,7 +345,7 @@
     display: flex; flex-direction: column;
   }
   .latest-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.07); transform: translateY(-2px); }
-  .latest-card-video { grid-column: 1 / -1; }
+  .latest-card-video { grid-column: span 1; }
   .latest-media { margin-bottom: 1rem; }
   .latest-tag {
     font-size: 0.7rem; font-weight: 500;
@@ -792,6 +792,26 @@
     <p class="section-desc">New content every week: practical analysis on AI, ESG, and real estate. Subscribe on <a href="https://sherryxucom.substack.com/" style="color:var(--teal);" target="_blank" rel="noopener">Substack</a> or watch on <a href="https://www.youtube.com/@DigiGasStation" style="color:var(--teal);" target="_blank" rel="noopener">YouTube</a>.</p>
     <div class="latest-grid">
 
+      <!-- VIDEO CARD 1 -->
+      <div class="latest-card latest-card-video">
+        <div class="latest-media">
+          <iframe src="https://www.youtube.com/embed/uIQWn1Iz_uI" title="Who Owns a Tokenised Building?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%; aspect-ratio:16/9; border-radius: var(--r);"></iframe>
+        </div>
+        <span class="latest-tag tag-video">Video</span>
+        <div class="latest-card-title">Who Owns a Tokenised Building? The Legal Question Nobody Is Asking</div>
+        <div class="latest-card-desc">When a building is tokenised, who actually owns it? Three models, Japan's RE STO market, and the "four tokens, four legal objects" framework.</div>
+      </div>
+
+      <!-- VIDEO CARD 2 -->
+      <div class="latest-card latest-card-video">
+        <div class="latest-media">
+          <iframe src="https://www.youtube.com/embed/d9lqO-Q_RJQ" title="6 Things Hong Kong Did for Tokenisation This Week" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%; aspect-ratio:16/9; border-radius: var(--r);"></iframe>
+        </div>
+        <span class="latest-tag tag-video">Video</span>
+        <div class="latest-card-title">6 Things Hong Kong Did for Tokenisation This Week (Dec 2026)</div>
+        <div class="latest-card-desc">A new law with no transition period, 18 approved products, BlackRock's first on-chain HKD fund, and exchange-level pilots.</div>
+      </div>
+
       <!-- ARTICLE CARD 1 -->
       <div class="latest-card">
         <span class="latest-tag tag-article">Article</span>
@@ -807,18 +827,6 @@
         <div class="latest-card-desc">Working Paper 1311 analysed 841 tokenised US properties across three platforms from 2019 to 2025. The findings are nuanced, important, and worth your time.</div>
         <div class="latest-card-footer"><a href="https://sherryxucom.substack.com/p/the-bis-just-studied-tokenised-real" target="_blank" rel="noopener" class="latest-link">Read on Substack</a></div>
       </div>
-
-      <!-- VIDEO CARD — uncomment and replace VIDEO_ID when ready -->
-      <!--
-      <div class="latest-card latest-card-video">
-        <div class="latest-media">
-          <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE" title="Latest video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%; aspect-ratio:16/9; border-radius: var(--r);"></iframe>
-        </div>
-        <span class="latest-tag tag-video">Video</span>
-        <div class="latest-card-title">Video title</div>
-        <div class="latest-card-desc">Video description.</div>
-      </div>
-      -->
 
     </div>
   </div>
